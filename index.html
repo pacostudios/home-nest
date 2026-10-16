@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8" />
+<meta content="width=device-width,initial-scale=1" name="viewport" />
+<title>HomeNest Care | Helping hands around the home</title>
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta
+    content="Friendly non-medical home assistance for older adults, families and anyone needing help with cleaning, meals, companionship, shopping and daily tasks."
+    name="description" />
+<link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+    rel="stylesheet" />
+<style>
+    :root {
+        --g: #244e42;
+        --p: #f9f8f2;
+        --s: #e8f0e9;
+        --t: #273c33
+    }
+
+    * {
+        box-sizing: border-box
+    }
+
+    html {
+        scroll-behavior: smooth
+    }
+
+    body {
+        margin: 0;
+        background: var(--p);
+        color: var(--t);
+        font-family: 'DM Sans', sans-serif
+    }
+
+    h1,
+    h2,
+    h3 {
+        font-family: Manrope;
+        letter-spacing: -.045em
+    }
+
+    h1 {
+        font-size: clamp(3.3rem, 6.5vw, 6.4rem);
+        line-height: 1.06;
+        margin: 18px 0
+    }
+
+    h2 {
+        font-size: clamp(2.2rem, 4vw, 3.8rem);
+        line-height: 1.15;
+        margin: 12px 0 24px
+    }
+
+    p {
+        line-height: 1.8;
+        color: #61746a
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit
+    }
+
+    .wrap {
+        width: min(1160px, 90%);
+        margin: auto
+    }
+
+    .top {
+        text-align: center;
+        background: #17372e;
+        color: white;
+        padding: 10px;
+        font-size: 13px
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: #f9f8f2f5;
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid #e2e8de
+    }
+
+    .nav {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between
+    }
+
+    .logo {
+        font-family: Manrope;
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: -1.5px
+    }
+
+    .logo b {
+        background: var(--g);
+        color: white;
+        border-radius: 12px;
+        padding: 5px 11px;
+        margin-right: 8px
+    }
+
+    .links {
+        display: flex;
+        gap: 25px;
+        align-items: center;
+        font-weight: 700;
+        font-size: 14px
+    }
+
+    .btn {
+        display: inline-block;
+        background: var(--g);
+        color: white;
+        padding: 16px 25px;
+        border-radius: 40px;
+        font-weight: 700;
+        border: 1px solid var(--g)
+    }
+
+    .btn.out {
+        background: transparent;
+        color: var(--g)
+    }
+
+    .btn.white {
+        background: white;
+        color: var(--g);
+        border-color: white
+    }
+
+    .menu {
+        display: none;
+        background: none;
+        border: 0;
+        font-size: 28px
+    }
+
+    .hero {
+        padding: 75px 0 95px
+    }
+
+    .heroGrid,
+    .split,
+    .contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7%;
+        align-items: center
+    }
+
+    .ey {
+        font-size: 12px;
+        color: #68927a;
+        font-weight: 800;
+        letter-spacing: 2px
+    }
+
+    .hero em {
+        font-style: normal;
+        color: #7aa68a
+    }
+
+    .lead {
+        font-size: 19px
+    }
+
+    .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 27px 0
+    }
+
+    .heroPhoto {
+        position: relative
+    }
+
+    .heroPhoto img {
+        height: 570px;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 230px 230px 28px 28px
+    }
+
+    .note {
+        position: absolute;
+        bottom: 35px;
+        left: -25px;
+        background: white;
+        padding: 22px;
+        border-radius: 18px;
+        box-shadow: 0 15px 45px #0002;
+        font-weight: 700
+    }
+
+    .section {
+        padding: 100px 0
+    }
+
+    .sage {
+        background: var(--s)
+    }
+
+    .center {
+        text-align: center;
+        max-width: 730px;
+        margin: 0 auto 45px
+    }
+
+    .cards,
+    .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px
+    }
+
+    .card {
+        background: white;
+        border: 1px solid #e2e9e0;
+        padding: 30px;
+        border-radius: 22px
+    }
+
+    .card:hover {
+        box-shadow: 0 20px 40px #18382b15
+    }
+
+    .symbol {
+        background: var(--s);
+        width: 55px;
+        height: 55px;
+        border-radius: 15px;
+        display: grid;
+        place-items: center;
+        font-size: 25px
+    }
+
+    .card a {
+        font-weight: 800;
+        color: var(--g)
+    }
+
+    .split img {
+        width: 100%;
+        height: 520px;
+        object-fit: cover;
+        border-radius: 25px 170px 25px 25px
+    }
+
+    .check {
+        margin: 15px 0;
+        font-weight: 700
+    }
+
+    .check:before {
+        content: '✓';
+        color: #65977c;
+        margin-right: 13px
+    }
+
+    .step {
+        border-top: 1px solid #b4cbbb;
+        padding-top: 22px
+    }
+
+    .step strong {
+        font-size: 50px;
+        color: #8fac99;
+        font-family: Manrope
+    }
+
+    .banner {
+        background: var(--g);
+        color: white;
+        padding: 60px;
+        border-radius: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px
+    }
+
+    .banner p {
+        color: #d0e1d5
+    }
+
+    .faq {
+        max-width: 850px;
+        margin: auto
+    }
+
+    .faq details {
+        padding: 23px 0;
+        border-bottom: 1px solid #d5e1d6
+    }
+
+    .faq summary {
+        font-weight: 800;
+        cursor: pointer
+    }
+
+    .form {
+        background: white;
+        padding: 35px;
+        border-radius: 25px
+    }
+
+    .field {
+        margin-bottom: 17px
+    }
+
+    .field label {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 7px
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+        width: 100%;
+        border: 1px solid #d6e2d9;
+        padding: 14px;
+        border-radius: 10px;
+        font: inherit
+    }
+
+    .field textarea {
+        min-height: 110px
+    }
+
+    .small {
+        font-size: 12px
+    }
+
+    footer {
+        background: #17372e;
+        color: white;
+        padding: 65px 0 25px
+    }
+
+    .foot {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 35px
+    }
+
+    footer p,
+    footer a {
+        color: #c3d4c8
+    }
+
+    footer a {
+        display: block;
+        margin: 12px 0
+    }
+
+    .bottom {
+        border-top: 1px solid #ffffff25;
+        margin-top: 40px;
+        padding-top: 20px;
+        font-size: 12px;
+        color: #c3d4c8
+    }
+
+    @media(max-width:850px) {
+        .menu {
+            display: block
+        }
+
+        .links {
+            display: none;
+            position: absolute;
+            top: 82px;
+            left: 0;
+            right: 0;
+            background: var(--p);
+            padding: 25px;
+            flex-direction: column
+        }
+
+        .links.open {
+            display: flex
+        }
+
+        .heroGrid,
+        .split,
+        .contact {
+            grid-template-columns: 1fr
+        }
+
+        .cards,
+        .steps {
+            grid-template-columns: repeat(2, 1fr)
+        }
+
+        .heroPhoto img {
+            height: 450px
+        }
+
+        .section {
+            padding: 70px 0
+        }
+
+        .banner {
+            padding: 35px;
+            flex-direction: column;
+            align-items: start
+        }
+    }
+
+    @media(max-width:550px) {
+
+        .cards,
+        .steps,
+        .foot {
+            grid-template-columns: 1fr
+        }
+
+        .heroPhoto img {
+            height: 380px
+        }
+
+        .note {
+            left: 10px
+        }
+
+        .logo {
+            font-size: 20px
+        }
+
+        .banner {
+            padding: 27px
+        }
+
+        .form {
+            padding: 22px
+        }
+    }
+
+    .motto-run {
+        font-family: Manrope, sans-serif;
+        font-weight: 800;
+        font-size: clamp(1.15rem, 2.2vw, 1.65rem);
+        color: var(--g);
+        min-height: 2.8em;
+        display: flex;
+        align-items: center;
+        overflow: hidden
+    }
+
+    .motto-text {
+        display: inline-block;
+        animation: mottoEnter .65s cubic-bezier(.2, .8, .2, 1) both
+    }
+
+    .motto-text.motto-exit {
+        animation: mottoExit .4s ease-in both
+    }
+
+    @keyframes mottoEnter {
+        from {
+            opacity: 0;
+            transform: translateY(22px)
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0)
+        }
+    }
+
+    @keyframes mottoExit {
+        to {
+            opacity: 0;
+            transform: translateY(-20px)
+        }
+    }
+
+    .card,
+    .step {
+        transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1), box-shadow .3s ease
+    }
+
+    .card:hover {
+        box-shadow: 0 20px 40px #18382b20;
+        transform: translateY(-6px)
+    }
+
+    .js-motion .card:not(.is-visible),
+    .js-motion .step:not(.is-visible) {
+        opacity: 0;
+        transform: translateY(34px)
+    }
+
+    .js-motion .card.is-visible,
+    .js-motion .step.is-visible {
+        opacity: 1;
+        transform: translateY(0)
+    }
+
+    section[id] {
+        scroll-margin-top: 85px
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+        html {
+            scroll-behavior: auto
+        }
+
+        .motto-text,
+        .motto-text.motto-exit {
+            animation: none
+        }
+
+        .card,
+        .step {
+            transition: none !important;
+            opacity: 1 !important;
+            transform: none !important
+        }
+    }
+
+    .top {
+        min-height: 43px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        padding: 9px 18px
+    }
+
+    .top-phrase {
+        display: block;
+        max-width: 100%;
+        text-align: center;
+        line-height: 1.4;
+        animation: topPhraseIn .6s ease both
+    }
+
+    .top-phrase.leaving {
+        animation: topPhraseOut .35s ease both
+    }
+
+    @keyframes topPhraseIn {
+        from {
+            opacity: 0;
+            transform: translateY(12px)
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0)
+        }
+    }
+
+    @keyframes topPhraseOut {
+        to {
+            opacity: 0;
+            transform: translateY(-12px)
+        }
+    }
+
+    #contact {
+        scroll-margin-top: 105px
+    }
+
+    #contact .contact {
+        align-items: start
+    }
+
+    #contact .form {
+        position: relative;
+        z-index: 1;
+        min-width: 0
+    }
+
+    #contact .field {
+        min-width: 0
+    }
+
+    @media(max-width:850px) {
+        #contact {
+            scroll-margin-top: 105px
+        }
+
+        #contact .contact {
+            gap: 28px
+        }
+
+        #contact .form {
+            margin: 0;
+            width: 100%
+        }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+        .top-phrase,
+        .top-phrase.leaving {
+            animation: none
+        }
+    }
+
+    .top-phrase,
+    .top-phrase.leaving {
+        animation: none !important;
+        transform: none !important;
+        opacity: 1 !important
+    }
+
+    .top-phrase {
+        display: inline-block;
+        min-height: 1.4em;
+        white-space: normal;
+        overflow-wrap: anywhere
+    }
+
+    .top-cursor {
+        display: inline-block;
+        width: 1px;
+        height: 1em;
+        background: currentColor;
+        vertical-align: -.12em;
+        margin-left: 2px;
+        animation: caretBlink .85s step-end infinite
+    }
+
+    @keyframes caretBlink {
+        50% {
+            opacity: 0
+        }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+        .top-cursor {
+            display: none
+        }
+    }
+
+    .map-shell {
+        display: grid;
+        grid-template-columns: minmax(260px, .8fr) minmax(0, 1.5fr);
+        background: #fff;
+        border: 1px solid #d9e6dc;
+        border-radius: 26px;
+        overflow: hidden;
+        min-height: 360px;
+        box-shadow: 0 14px 36px #17372e0d
+    }
+
+    .map-info {
+        padding: clamp(24px, 4vw, 48px);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center
+    }
+
+    .map-info h3 {
+        font-size: clamp(1.5rem, 3vw, 2.1rem);
+        margin: 12px 0
+    }
+
+    .map-info .btn {
+        margin-top: 14px
+    }
+
+    .map-shell iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 360px;
+        border: 0
+    }
+
+    #locations {
+        scroll-margin-top: 105px
+    }
+
+    @media(max-width:700px) {
+        .map-shell {
+            grid-template-columns: 1fr
+        }
+
+        .map-shell iframe {
+            height: 320px;
+            min-height: 320px
+        }
+    }
+
+    /* Keep the About CTA fully inside its section on narrow screens. */
+    #about .split>div:last-child {
+        min-width: 0;
+        display: flow-root
+    }
+
+    #about .about-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 24px;
+        margin-bottom: 8px;
+        max-width: 100%;
+        position: relative
+    }
+
+    @media(max-width:850px) {
+        #about {
+            padding-bottom: 92px
+        }
+
+        #about .split {
+            align-items: start;
+            row-gap: 38px
+        }
+
+        #about .about-cta {
+            margin-bottom: 12px
+        }
+    }
+
+    @media(max-width:550px) {
+        #about {
+            padding-bottom: 104px
+        }
+
+        #about .about-cta {
+            margin-top: 28px;
+            margin-bottom: 16px
+        }
+
+        #how {
+            padding-top: 76px
+        }
+    }
+
+    /* Brand palette derived from the supplied HomeNest Care logo */
+    :root {
+        --g: #315b4a;
+        --p: #fffdf9;
+        --s: #f0f2e9;
+        --t: #294638;
+        --gold: #c59254;
+        --peach: #e5af83
+    }
+
+    .top,
+    footer {
+        background: #244638
+    }
+
+    .hero em {
+        color: #b8844e
+    }
+
+    .ey {
+        color: #a57849
+    }
+
+    .check:before {
+        color: #c59254
+    }
+
+    .btn {
+        transition: background .25s ease, transform .25s ease
+    }
+
+    .btn:hover {
+        background: #244638;
+        transform: translateY(-2px)
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        letter-spacing: -1px;
+        color: #315b4a;
+        font-family: Georgia, serif;
+        font-weight: 700;
+        white-space: nowrap
+    }
+
+    .brand-mark {
+        width: 48px;
+        height: 48px;
+        object-fit: contain;
+        border-radius: 12px;
+        mix-blend-mode: multiply
+    }
+
+    .footer-brand img {
+        width: min(340px, 100%);
+        height: auto;
+        border-radius: 10px;
+        display: block;
+        background: white
+    }
+
+    .footer-brand {
+        max-width: 340px
+    }
+
+    @media(max-width:550px) {
+        .brand-mark {
+            width: 40px;
+            height: 40px
+        }
+
+        .logo {
+            font-size: 19px;
+            gap: 6px
+        }
+
+        .nav {
+            height: 76px
+        }
+
+        .links {
+            top: 76px
+        }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+        .btn {
+            transition: none
+        }
+    }
+</style>
+<div aria-label="HomeNest Care values" class="top"><span class="top-phrase" id="top-phrase">Thoughtful care, familiar
+        comforts, meaningful connections.</span></div>
+<header>
+    <div class="wrap nav"><a class="logo" href="#home"><img class="brand-mark" src="homenest-mark.png" alt="" />HomeNest
+            Care</a>
+        <nav class="links" id="links"><a href="#about">About</a><a href="#services">Services</a><a href="#how">How it
+                works</a><a href="#locations">Locations</a><a href="#faq">FAQs</a><a class="btn" href="#contact">Let's
+                talk ↗</a></nav><button aria-label="Toggle menu" class="menu"
+            onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+    </div>
+</header>
+<main>
+    <section class="hero" id="home">
+        <div class="wrap heroGrid">
+            <div><span class="ey">WELCOME TO HOMENEST CARE</span>
+                <h1>Care that feels <em>like home.</em></h1>
+                <div aria-label="Care that puts you first. Support for every chapter. Independence, every day."
+                    class="motto-run"><span class="motto-text" id="motto-text">Care that puts you first.</span></div>
+                <p class="lead">Friendly, non-medical help at home for older adults, families and anyone who needs an
+                    extra hand. Stay comfortable, connected and independent in familiar surroundings.</p>
+                <div class="actions"><a class="btn" href="#contact">Find your care →</a><a class="btn out"
+                        href="#services">Explore services</a></div>
+                <p class="small">Senior home assistance · Cleaning · Companionship · Meals · Shopping</p>
+            </div>
+            <div class="heroPhoto"><img alt="Care professional helping a client"
+                    src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" />
+                <div class="note">♡ Care with compassion<br /><small style="font-weight:400;color:#789">Made personal,
+                        always.</small></div>
+            </div>
+        </div>
+    </section>
+    <section class="section sage" id="services">
+        <div class="wrap">
+            <div class="center"><span class="ey">OUR SERVICES</span>
+                <h2>The right support makes all the difference.</h2>
+                <p>Thoughtful, practical assistance for elderly people, families and anyone who would appreciate an
+                    extra helping hand at home.</p>
+            </div>
+            <div class="cards">
+                <article class="card">
+                    <div class="symbol">⌂</div>
+                    <h3>Home Cleaning</h3>
+                    <p>Help with everyday tidying, dusting, vacuuming, mopping and keeping your home welcoming.</p><a
+                        href="#contact">Enquire ↗</a>
+                </article>
+                <article class="card">
+                    <div class="symbol">✦</div>
+                    <h3>Laundry &amp; Linen</h3>
+                    <p>Assistance with washing, folding, changing bed linen and organising laundry.</p><a
+                        href="#contact">Enquire ↗</a>
+                </article>
+                <article class="card">
+                    <div class="symbol">☕</div>
+                    <h3>Meal Preparation</h3>
+                    <p>Practical help preparing everyday meals, organising ingredients and tidying the kitchen.</p><a
+                        href="#contact">Enquire ↗</a>
+                </article>
+                <article class="card">
+                    <div class="symbol">🛒</div>
+                    <h3>Grocery Shopping</h3>
+                    <p>Support with shopping lists, grocery runs and putting essentials away.</p><a
+                        href="#contact">Enquire ↗</a>
+                </article>
+                <article class="card">
+                    <div class="symbol">♡</div>
+                    <h3>Companionship &amp; Friendly Visits</h3>
+                    <p>Conversation, shared activities and friendly company for older adults or anyone who would
+                        appreciate a visit.</p><a href="#contact">Enquire ↗</a>
+                </article>
+                <article class="card">
+                    <div class="symbol">☀</div>
+                    <h3>Outings &amp; Everyday Errands</h3>
+                    <p>Help with shopping, appointments and local outings, subject to transport arrangements and
+                        availability.</p><a href="#contact">Enquire ↗</a>
+                </article>
+            </div>
+            <p class="small">Services shown are examples. Exact tasks, availability and pricing will be confirmed before
+                booking.</p>
+        </div>
+    </section>
+    <section class="section" id="about">
+        <div class="wrap split"><img alt="Healthcare professional speaking with a client" loading="lazy"
+                src="https://images.unsplash.com/photo-1576765607924-babca6c38d5d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" />
+            <div><span class="ey">A LITTLE ABOUT US</span>
+                <h2>Great care starts with understanding.</h2>
+                <p>At HomeNest Care, we believe everyday life should feel easier. We offer practical, friendly,
+                    non-medical support at home, including companionship and everyday tasks. Our assistance can be
+                    especially helpful for elderly people who want to stay comfortable, supported and independent in
+                    their own homes.</p>
+                <div class="check">At-home assistance for elderly people and families</div>
+                <div class="check">Flexible visits shaped around your routine</div>
+                <div class="check">Companionship and respectful, friendly visits</div><a class="btn about-cta"
+                    href="#contact">Get in touch →</a>
+            </div>
+        </div>
+    </section>
+    <section class="section sage" id="how">
+        <div class="wrap">
+            <div class="center"><span class="ey">GETTING STARTED</span>
+                <h2>A helping hand in three simple steps.</h2>
+            </div>
+            <div class="steps">
+                <div class="step"><strong>01</strong>
+                    <h3>Let's talk</h3>
+                    <p>Tell us which household tasks you would like help with and when.</p>
+                </div>
+                <div class="step"><strong>02</strong>
+                    <h3>Plan together</h3>
+                    <p>We discuss your priorities, schedule and what assistance is available.</p>
+                </div>
+                <div class="step"><strong>03</strong>
+                    <h3>Begin your journey</h3>
+                    <p>Once arrangements are confirmed, enjoy practical help around the home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="wrap">
+            <div class="banner">
+                <div><span class="ey" style="color:#bcd7c5">WE'RE HERE TO LISTEN</span>
+                    <h2>Let's make everyday life a little easier.</h2>
+                    <p>Have a question or want to explore your care options?</p>
+                </div><a class="btn white" href="#contact">Start a conversation ↗</a>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="faq" style="padding-top:20px">
+        <div class="wrap">
+            <div class="center"><span class="ey">GOOD TO KNOW</span>
+                <h2>Frequently asked questions</h2>
+            </div>
+            <div class="faq">
+                <details>
+                    <summary>What home assistance services do you offer?</summary>
+                    <p>You can enquire about household cleaning, laundry, meal preparation, grocery shopping, household
+                        organisation and everyday errands. We will confirm the exact tasks available.</p>
+                </details>
+                <details>
+                    <summary>Can I arrange regular or occasional help?</summary>
+                    <p>Please tell us whether you need a one-off visit or ongoing household assistance. Scheduling is
+                        subject to availability.</p>
+                </details>
+                <details>
+                    <summary>Can older adults use HomeNest Care?</summary>
+                    <p>Yes. Our proposed home assistance services are suitable for older adults who would like help with
+                        household tasks, meals, shopping or friendly companionship. We provide private, non-medical help
+                        with everyday living at home.</p>
+                </details>
+                <details>
+                    <summary>Is this a registered aged care, NDIS or nursing service?</summary>
+                    <p>No such registration is claimed. HomeNest Care is presented as a private, non-medical home
+                        assistance service. Clinical nursing, personal care and funded program services are not
+                        advertised.</p>
+                </details>
+                <details>
+                    <summary>Which suburbs do you service?</summary>
+                    <p>Our service area is being finalised. The map below shows Melbourne as an illustrative location,
+                        not a confirmed coverage boundary.</p>
+                </details>
+                <details>
+                    <summary>How do I get started?</summary>
+                    <p>Use the enquiry form below to prepare your request. The preview form does not send enquiries
+                        until it is connected to a secure service.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="section sage" id="locations">
+        <div class="wrap">
+            <div class="center"><span class="ey">WHERE WE HELP</span>
+                <h2>Help, close to home.</h2>
+                <p>Explore our location map. The Melbourne pin is illustrative while HomeNest Care confirms its actual
+                    service suburbs.</p>
+            </div>
+            <div class="map-shell">
+                <div class="map-info"><span class="ey">SERVICE AREA</span>
+                    <h3>Melbourne &amp; surrounds</h3>
+                    <p>Coverage has not yet been confirmed. Contact us with your suburb to enquire about availability.
+                    </p><a class="btn" href="#contact">Ask about your suburb →</a>
+                </div><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=144.80%2C-37.95%2C145.15%2C-37.68&amp;layer=mapnik&amp;marker=-37.8136%2C144.9631"
+                    title="Illustrative map of Melbourne, Victoria"></iframe>
+            </div>
+            <p class="small">Map is for orientation only and does not represent a confirmed service boundary.</p>
+        </div>
+    </section>
+    <section class="section sage" id="contact">
+        <div class="wrap contact">
+            <div><span class="ey">LET'S CONNECT</span>
+                <h2>We're here when you're ready.</h2>
+                <p>Tell us which household tasks you need help with, how often and your preferred location. We will
+                    discuss what may be possible.</p>
+                <p><b>Phone:</b> Coming soon<br /><b>Email:</b> Coming soon<br /><b>Service area:</b> To be confirmed
+                </p>
+                <p class="small">Contact details are placeholders. No enquiries are transmitted from this preview.</p>
+            </div>
+            <form class="form"
+                onsubmit="event.preventDefault();alert('Preview only: this form is not connected yet. We can activate secure enquiry delivery when HomeNest Care contact details are ready.')">
+                <h3>Send an enquiry</h3>
+                <div class="field"><label for="name">Your name</label><input id="name" placeholder="Full name"
+                        required="" /></div>
+                <div class="field"><label for="email">Email address</label><input id="email"
+                        placeholder="you@example.com" required="" type="email" /></div>
+                <div class="field"><label for="type">I'm interested in</label><select id="type">
+                        <option>Home cleaning</option>
+                        <option>Laundry &amp; linen</option>
+                        <option>Meal preparation</option>
+                        <option>Grocery shopping</option>
+                        <option>Companionship &amp; friendly visits</option>
+                        <option>Outings &amp; everyday errands</option>
+                        <option>Other home assistance</option>
+                    </select></div>
+                <div class="field"><label for="message">How can we help?</label><textarea id="message"
+                        placeholder="Which household tasks do you need help with? Include your suburb and preferred days."
+                        required=""></textarea></div><button class="btn" type="submit">Prepare enquiry →</button>
+                <p class="small">Demo form only. Do not enter sensitive health information.</p>
+            </form>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="wrap">
+        <div class="foot">
+            <div>
+                <div class="footer-brand"><img src="homenest-logo.jpg"
+                        alt="HomeNest Care, Care Today, Brighter Tomorrows" loading="lazy" /></div>
+                <p>Thoughtful care. Familiar comforts. A place to belong.</p>
+            </div>
+            <div>
+                <h3>Explore</h3><a href="#about">About us</a><a href="#services">Services</a><a href="#how">How it
+                    works</a><a href="#locations">Locations</a>
+            </div>
+            <div>
+                <h3>Help</h3><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#contact">Care enquiries</a>
+            </div>
+        </div>
+        <div class="bottom">© <span id="year"></span> HomeNest Care. Website preview. Business and compliance
+            information pending verification.</div>
+    </div>
+</footer>
+<script>(() => { const el = document.getElementById('top-phrase'); if (!el) return; const phrases = ['Thoughtful care, familiar comforts, meaningful connections.', 'Friendly help for elderly people at home.', 'More comfort in everyday living.', 'Companionship and everyday comfort.']; const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches; if (reduced) { el.textContent = phrases[0]; return; } const cursor = document.createElement('span'); cursor.className = 'top-cursor'; cursor.setAttribute('aria-hidden', 'true'); el.after(cursor); let phrase = 0, pos = 0, deleting = false; el.textContent = ''; const tick = () => { const current = phrases[phrase]; if (!deleting) { pos = Math.min(pos + 1, current.length); el.textContent = current.slice(0, pos); if (pos === current.length) { deleting = true; setTimeout(tick, 2200); return; } setTimeout(tick, 55); } else { pos = Math.max(pos - 1, 0); el.textContent = current.slice(0, pos); if (pos === 0) { phrase = (phrase + 1) % phrases.length; deleting = false; setTimeout(tick, 350); return; } setTimeout(tick, 25); } }; tick(); })(); document.getElementById('year').textContent = new Date().getFullYear(); document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => document.getElementById('links').classList.remove('open'))); (() => { const el = document.getElementById('motto-text'); const phrases = ['Care that puts you first.', 'Helping seniors feel at home.', 'More time for what matters.', 'A helping hand, close to home.']; if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; let i = 0; setInterval(() => { el.classList.add('motto-exit'); setTimeout(() => { i = (i + 1) % phrases.length; el.textContent = phrases[i]; el.classList.remove('motto-exit'); el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; }, 400) }, 3400) })(); (() => { if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return; document.documentElement.classList.add('js-motion'); const items = [...document.querySelectorAll('.card,.step')]; const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target) } }) }, { threshold: .12, rootMargin: '0px 0px -35px 0px' }); items.forEach((item, i) => { item.style.transitionDelay = `${(i % 3) * 105}ms`; observer.observe(item) }); })();</script>
+
+</html>
