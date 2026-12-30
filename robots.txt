@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://homenestcare.com.au/sitemap.xml
